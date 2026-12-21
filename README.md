@@ -6,7 +6,7 @@ Nice Shop is an online store for phones, tablets and accessories, built with a f
 
 ## Demo
 
-You can view a live demo of the application here: [DEMO]([https://artembaranovsky1.github.io/react_phone-catalog](https://artembaranovsky1.github.io/Nice-Shop/#/ ))
+You can view a live demo of the application here: [DEMO](https://artembaranovsky1.github.io/Nice-Shop/#/)
 
 ## Key Features
 
