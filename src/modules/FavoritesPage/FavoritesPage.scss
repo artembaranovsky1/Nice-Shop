@@ -1,11 +1,8 @@
 @use '/src/styles/mixins' as *;
 
 .favorite-content {
-  margin: 0 48px;
-
-  @include down(desktop) {
-    margin: 0 32px;
-  }
+  max-width: 1136px;
+  margin: auto;
 
   @include down(tablet) {
     margin: 0 24px;

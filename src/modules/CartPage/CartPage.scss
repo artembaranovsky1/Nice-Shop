@@ -3,13 +3,12 @@
 @use '/src/styles/mixins' as *;
 
 .card-page {
-  margin: 0 48px;
-
-  @include down(desktop) {
-    margin: 0 32px;
-  }
+  width: 100%;
+  max-width: 1136px;
+  margin: auto;
 
   @include down(tablet) {
+    width: auto;
     margin: 0 24px;
   }
 
@@ -38,13 +37,14 @@
 }
 
 .cart__cards {
+  flex: 1;
   display: flex;
   flex-direction: column;
   gap: 16px;
 }
 
 .cart__card {
-  width: 752px;
+  width: 100%;
   height: 128px;
   padding: 24px;
   gap: 24px;
@@ -240,12 +240,6 @@
   }
 
   &-button {
-    width: 150px;
-
-    @include down(phone) {
-      width: 100%;
-    }
-
     &--confirm {
       background-color: $primary-color;
       color: $white-color;
@@ -255,5 +249,14 @@
       background-color: $white-color;
       border: 1px solid $icons-color;
     }
+  }
+}
+
+.cart__message .cart__message-button {
+  width: 150px;
+  height: 48px;
+
+  @include down(phone) {
+    width: 100%;
   }
 }
